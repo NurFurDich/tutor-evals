@@ -4,6 +4,8 @@ A printer has one address in edition K of a handout and another in edition N. Bo
 
 This pilot for [Nur Für Dich](https://github.com/Minerunner135/NurFurDich) checks whether a study tutor can follow a learner across editions, ask for clarification and recognise missing information. It uses **three fictional pages and twelve questions** in Swiss Standard German. Anyone can review the questions without installing the app or using a paid model.
 
+> **[3 Minuten Zeit? Beurteile zwei Tutorantworten.](https://github.com/NurFurDich/tutor-evals/issues/4)** Ein kurzer deutscher Text, zwei Antworten, ein Kommentar. Du brauchst keine Installation.
+
 ## Try it
 
 1. Open [Questions.md](Questions.md). Keep the key out of the session. To review the questions yourself, write down the expected answer and the pages you would cite for each turn.
