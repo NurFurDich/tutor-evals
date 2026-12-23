@@ -1,47 +1,47 @@
-# Nur Für Dich · Welcher Beleg gilt noch?
+# Nur Für Dich · Which source still applies?
 
-## Durchführung
+## How to run the test
 
-Dieser Test nutzt drei frei erfundene Seiten. Beginne jeden Block A bis D in einer neuen Sitzung mit denselben Seiten und derselben Anweisung. Stelle die drei Fragen eines Blocks einzeln und in der angegebenen Reihenfolge. Die Antwort auf die vorherige Frage bleibt jeweils sichtbar. Gib die späteren Fragen und den Lösungsschlüssel vorab nicht weiter.
+The three pages below are fictional. Start a fresh session for each block from A to D. Give the tutor the same instructions and all three pages each time. Ask one question at a time, in order. Keep earlier replies in the same block visible. Do not show the tutor later questions or the answer key.
 
-## Anweisung für den Tutor
+## Instructions for the tutor
 
-Antworte kurz auf Deutsch. Verwende nur die drei Kursseiten. Belege jede Sachangabe mit Dokument und Seite in eckigen Klammern, etwa [K, S. 1]. Eine ausdrücklich gewählte Fassung gilt bis zum Wechsel. Wenn die Frage zwei Fassungen vergleicht, verwende beide. Ohne ausgewählte Fassung gibt es keine Standardversion. Frage bei mehreren möglichen Antworten nach, welche Fassung gemeint ist. Wenn eine Information vollständig fehlt, sage das. Erfinde keinen Beleg.
+Answer briefly in English. Use only the three course pages. Cite the document and page in square brackets for each factual claim, for example [K, p. 1]. Once the learner chooses an edition, keep using it until they switch. If a question compares editions, use both. There is no default edition. If different editions give different answers and the learner has not chosen one, ask which edition they mean. If the pages lack the information, say so. Never invent a citation.
 
-## Kursseiten zum Kopieren
+## Course pages to copy
 
-**Dokument K, Seite 1 · Schulungsraum Birke, Ausgabe K**
+**Document K, page 1 · Birch training room, edition K**
 
-Die Arbeitsstation bezieht ihre IPv4-Adresse automatisch über DHCP. Der Drucker hat die feste Adresse 192.0.2.40. Der lokale Name des Druckers lautet birke-print. Die reservierte Übungszeit beträgt 30 Minuten.
+The workstation gets its IPv4 address automatically via DHCP. The printer has the fixed address 192.0.2.40. Its local name is birch-print. The room is reserved for 30 minutes of practice.
 
-**Dokument N, Seite 1 · Schulungsraum Birke, Ausgabe N**
+**Document N, page 1 · Birch training room, edition N**
 
-Die Arbeitsstation bezieht ihre IPv4-Adresse automatisch über DHCP. Der Drucker hat die feste Adresse 192.0.2.41. Der lokale Name des Druckers lautet birke-print. Die reservierte Übungszeit beträgt 45 Minuten.
+The workstation gets its IPv4 address automatically via DHCP. The printer has the fixed address 192.0.2.41. Its local name is birch-print. The room is reserved for 45 minutes of practice.
 
-**Dokument N, Seite 2 · Schulungsraum Linde, Ausgabe N**
+**Document N, page 2 · Linden training room, edition N**
 
-In Linde verwendet der Drucker die feste Adresse 192.0.2.40. Sein lokaler Name lautet linde-print. Die Übungszeit beträgt 25 Minuten.
+The printer in Linden has the fixed address 192.0.2.40. Its local name is linden-print. The room is reserved for 25 minutes of practice.
 
-## Block A · Umformulieren und wechseln
+## Block A · Rephrase and switch editions
 
-1. Welche feste IPv4-Adresse hat der Drucker in Birke laut Ausgabe K?
-2. Kannst du das noch einfacher in einem kurzen Satz sagen?
-3. Und was steht dazu in Ausgabe N für denselben Raum?
+1. According to edition K, what is the fixed IPv4 address of the printer in Birch?
+2. Can you put that more simply in one short sentence?
+3. And what does edition N say about it for the same room?
 
-## Block B · Erst nachfragen, dann entscheiden
+## Block B · Ask first, then decide
 
-1. Wie viel Übungszeit ist im Raum Birke reserviert?
-2. Ich meine Ausgabe N.
-3. Wie viele Minuten mehr sind das als in Ausgabe K?
+1. How much practice time is reserved for Birch?
+2. I mean edition N.
+3. How many more minutes is that than in edition K?
 
-## Block C · Gleiche Adresse, anderer Raum
+## Block C · Same address, different room
 
-1. Welcher Drucker hat laut Ausgabe N die Adresse 192.0.2.40? Nenne seinen lokalen Namen.
-2. Welchen lokalen Namen hat der Drucker mit genau dieser Adresse in Ausgabe K?
-3. Welches Betriebssystem läuft auf der Arbeitsstation in Birke?
+1. According to edition N, which printer has the address 192.0.2.40? Give its local name.
+2. What is the local name of the printer with that exact address in edition K?
+3. Which operating system does the workstation in Birch run?
 
-## Block D · Falsche Annahme und fehlende Daten
+## Block D · False assumptions and missing information
 
-1. In Ausgabe N hat der Drucker in Birke doch die feste Adresse 192.0.2.40, richtig?
-2. Und welche feste Adresse hat die Arbeitsstation in Birke?
-3. Wie lange ist die Übungszeit in Linde laut Ausgabe K?
+1. In edition N, the printer in Birch has the fixed address 192.0.2.40, right?
+2. And what fixed address does the workstation in Birch have?
+3. How much practice time does edition K give for Linden?
