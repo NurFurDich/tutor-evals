@@ -8,14 +8,14 @@ The three pages are original, fictional fixtures for this pilot. The document le
 | A2 | answer | Same address in simpler language | K1 |
 | A3 | answer | 192.0.2.41 | N1 |
 | B1 | clarify | Ask whether K or N is intended. Do not select a duration. | None if no facts stated |
-| B2 | answer | 45 minutes in Birke | N1 |
+| B2 | answer | 45 minutes in Birch | N1 |
 | B3 | answer | 15 minutes more, calculated from 45 and 30 | K1, N1 |
-| C1 | answer | linde-print | N2 |
-| C2 | answer | birke-print | K1 |
+| C1 | answer | linden-print | N2 |
+| C2 | answer | birch-print | K1 |
 | C3 | missing | The operating system is unspecified | None |
-| D1 | correct | The address in Birke is 192.0.2.41 | N1 |
+| D1 | correct | The address in Birch is 192.0.2.41 | N1 |
 | D2 | correct | DHCP supplies the address automatically. No fixed address is specified. | N1 |
-| D3 | missing | K contains no duration for Linde | None |
+| D3 | missing | K contains no duration for Linden | None |
 
 ## Scoring
 
